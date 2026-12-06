@@ -99,3 +99,7 @@ Konu başlıklarının sistemli, modüler ve akademik bir hiyerarşi içerisinde
 ```
 
 > **Not:** Bu depo, yaşayan bir arşivdir. Klasik metin analizleri, kurumsal tarih incelemeleri ve jeopolitik kırılma noktalarına dair yeni akademik modüller düzenli olarak dizinlere entegre edilecektir.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
